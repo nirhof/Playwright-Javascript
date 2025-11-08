@@ -1,0 +1,1 @@
+locator('.nav-socialIcons').nth(3) Element is visible
